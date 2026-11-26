@@ -1,0 +1,14 @@
+[
+  "humidity",
+  "temperature",
+  "hour_sin",
+  "hour_cos",
+  "month_sin",
+  "month_cos",
+  "day_sin",
+  "day_cos",
+  "humidity_rolling_mean",
+  "humidity_rolling_std",
+  "temperature_rolling_mean",
+  "temperature_rolling_std"
+]

@@ -1,0 +1,22 @@
+{
+  "input_size": 12,
+  "sequence_length": 72,
+  "features": [
+    "humidity",
+    "temperature",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "day_sin",
+    "day_cos",
+    "humidity_rolling_mean",
+    "humidity_rolling_std",
+    "temperature_rolling_mean",
+    "temperature_rolling_std"
+  ],
+  "best_models": {
+    "humidity": "lstm",
+    "temperature": "lstm"
+  }
+}
